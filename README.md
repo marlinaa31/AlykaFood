@@ -33,7 +33,7 @@ Proyek AlykaFood dikembangkan secara kolaboratif oleh empat anggota tim. Setiap 
 |---|---|---|---|
 | 1 | Marlina | Pengembangan Halaman Beranda (Home Page) | [@marlinaa31](https://github.com/marlinaa31) |
 | 2 | Maulidya Amanda Putri | Pengembangan Halaman Menu | [@maulidyamnda](https://github.com/maulidyamnda) |
-| 3 | Arifahsy | Pengembangan Halaman Tentang Kami (About Us) | Arifahsy |
+| 3 | Arifahsy | Pengembangan Halaman Tentang Kami (About Us) | [@Arifahsy](https://github.com/Arifahsy) |
 | 4 | Rozatul Miyana | Pengembangan Halaman Kontak (Contact Us) | [@rztlmyn](https://github.com/rztlmyn) |
 
 ## Fitur Website
