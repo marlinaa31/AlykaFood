@@ -23,7 +23,7 @@ Website ini dikembangkan untuk memudahkan pelanggan dalam mengenal AlykaFood ser
 
 Berikut merupakan tampilan halaman utama (Home Page) dari website AlykaFood.
 
-![AlykaFood Home Page](assets/alykafood-homepage.png)
+![AlykaFood Home Page](frontend/src/assets/images/HomePage.png)
 
 ## Anggota Tim
 
